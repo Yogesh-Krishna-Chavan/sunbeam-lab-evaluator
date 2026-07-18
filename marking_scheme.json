@@ -1,0 +1,31 @@
+{
+  "exam_title": "Command-line To-Do Application (Python)",
+  "question": "Build a command-line To-Do application in Python.\n\nRequirements:\n1. Add a task with a title.\n2. List all tasks with their status (done / pending).\n3. Mark a task as complete by its id.\n4. Delete a task by its id.\n5. Persist tasks to a local JSON file so they survive between runs.\n\nThe code should be organised, handle invalid input gracefully, and include a short README explaining how to run it.",
+  "criteria": [
+    {
+      "criterion": "Task Data Design",
+      "max_marks": 8,
+      "description": "Each task has an id, a title, and a done/pending status; tasks are represented with a clean structure (class, dataclass, or dict)."
+    },
+    {
+      "criterion": "Add & List Tasks",
+      "max_marks": 8,
+      "description": "Add a task with a title and list all tasks showing their status (done / pending)."
+    },
+    {
+      "criterion": "Mark Complete & Delete by ID",
+      "max_marks": 8,
+      "description": "Mark a task complete by its id and delete a task by its id, with correct id lookup and control flow."
+    },
+    {
+      "criterion": "Persistence (JSON)",
+      "max_marks": 9,
+      "description": "Tasks are saved to and reloaded from a local JSON file so they survive between runs."
+    },
+    {
+      "criterion": "Code Quality, Validation & README",
+      "max_marks": 7,
+      "description": "Organised readable code, graceful handling of invalid input, and a short README explaining how to run it."
+    }
+  ]
+}

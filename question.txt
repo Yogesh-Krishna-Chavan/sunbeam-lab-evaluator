@@ -1,0 +1,11 @@
+Build a command-line To-Do application in Python.
+
+Requirements:
+1. Add a task with a title.
+2. List all tasks with their status (done / pending).
+3. Mark a task as complete by its id.
+4. Delete a task by its id.
+5. Persist tasks to a local JSON file so they survive between runs.
+
+The code should be organised, handle invalid input gracefully, and include
+a short README explaining how to run it.
